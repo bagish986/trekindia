@@ -1,0 +1,808 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #17251d;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.trek-hero {
+    min-height: 80vh;
+
+    position: relative;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.65)
+        ),
+        url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1920&q=90");
+
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* NAVBAR */
+
+.trek-navbar {
+    width: min(1200px, 90%);
+    height: 90px;
+
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: relative;
+    z-index: 5;
+}
+
+
+.logo {
+    color: white;
+
+    font-size: 28px;
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+
+.logo span,
+.footer-logo span {
+    color: #ffb703;
+}
+
+
+.back-home {
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+
+.back-home:hover {
+    color: #ffb703;
+}
+
+
+/* HERO CONTENT */
+
+.hero-content {
+    min-height: calc(80vh - 90px);
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 30px;
+}
+
+
+.location {
+    color: #ffb703;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 18px;
+}
+
+
+.hero-content h1 {
+    font-size: clamp(48px, 7vw, 85px);
+
+    margin-bottom: 20px;
+}
+
+
+.tagline {
+    max-width: 650px;
+
+    color: #eeeeee;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================
+   INFORMATION BAR
+========================= */
+
+.trek-info-bar {
+    max-width: 1100px;
+
+    margin: -45px auto 0;
+
+    position: relative;
+    z-index: 10;
+
+    background: white;
+
+    border-radius: 16px;
+
+    padding: 32px;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+
+.info-item {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 14px;
+
+    border-right: 1px solid #e6e6e6;
+}
+
+
+.info-item:last-child {
+    border-right: none;
+}
+
+
+.info-item > span {
+    font-size: 25px;
+}
+
+
+.info-item p {
+    color: #818681;
+
+    font-size: 11px;
+
+    margin-bottom: 5px;
+}
+
+
+.info-item h3 {
+    font-size: 14px;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-trek {
+    padding: 130px 5% 110px;
+}
+
+
+.about-container {
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 80px;
+
+    align-items: center;
+}
+
+
+.about-image img {
+    width: 100%;
+    height: 550px;
+
+    object-fit: cover;
+
+    border-radius: 18px;
+
+    display: block;
+}
+
+
+.section-label {
+    color: #e99b00 !important;
+
+    font-size: 12px !important;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 14px !important;
+}
+
+
+.about-content h2 {
+    font-size: 43px;
+
+    margin-bottom: 25px;
+}
+
+
+.about-content > p {
+    color: #666d68;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    margin-bottom: 18px;
+}
+
+
+/* =========================
+   GENERAL HEADING
+========================= */
+
+.section-heading {
+    max-width: 700px;
+
+    margin: 0 auto 60px;
+
+    text-align: center;
+}
+
+
+.section-heading > p {
+    color: #e99b00;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 12px;
+}
+
+
+.section-heading h2 {
+    font-size: 42px;
+
+    margin-bottom: 13px;
+}
+
+
+.section-heading > span {
+    color: #707772;
+
+    font-size: 15px;
+}
+
+
+/* =========================
+   ITINERARY
+========================= */
+
+.itinerary {
+    padding: 110px 5%;
+
+    background: #f7f8f5;
+}
+
+
+.timeline {
+    max-width: 850px;
+
+    margin: auto;
+}
+
+
+.timeline-item {
+    display: grid;
+
+    grid-template-columns: 70px 1fr;
+
+    gap: 25px;
+
+    position: relative;
+
+    padding-bottom: 40px;
+}
+
+
+.timeline-item:not(:last-child)::before {
+    content: "";
+
+    position: absolute;
+
+    top: 55px;
+    left: 27px;
+
+    width: 2px;
+    height: calc(100% - 40px);
+
+    background: #d8ddd9;
+}
+
+
+.day {
+    width: 56px;
+    height: 56px;
+
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #17251d;
+
+    color: #ffb703;
+
+    border-radius: 50%;
+
+    font-size: 15px;
+    font-weight: 700;
+}
+
+
+.timeline-content {
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 12px;
+
+    transition: 0.3s;
+}
+
+
+.timeline-content:hover {
+    transform: translateX(6px);
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+.timeline-content > p {
+    color: #e99b00;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 7px;
+}
+
+
+.timeline-content h3 {
+    margin-bottom: 10px;
+
+    font-size: 19px;
+}
+
+
+.timeline-content span {
+    color: #707772;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================
+   INCLUSIONS
+========================= */
+
+.inclusions {
+    padding: 110px 5%;
+}
+
+
+.inclusion-container {
+    max-width: 1000px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 30px;
+}
+
+
+.inclusion-box {
+    padding: 35px;
+
+    border-radius: 15px;
+}
+
+
+.included {
+    background: #edf7f0;
+}
+
+
+.not-included {
+    background: #fff1ee;
+}
+
+
+.inclusion-box h3 {
+    margin-bottom: 25px;
+
+    font-size: 20px;
+}
+
+
+.included h3 {
+    color: #278a56;
+}
+
+
+.not-included h3 {
+    color: #bd5040;
+}
+
+
+.inclusion-box ul {
+    list-style: none;
+}
+
+
+.inclusion-box li {
+    color: #59605b;
+
+    padding: 10px 0;
+
+    font-size: 14px;
+
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+
+/* =========================
+   CTA
+========================= */
+
+.trek-cta {
+    padding: 100px 20px;
+
+    background: #17251d;
+
+    color: white;
+
+    text-align: center;
+}
+
+
+.trek-cta > div {
+    max-width: 700px;
+
+    margin: auto;
+}
+
+
+.trek-cta p {
+    color: #ffb703;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+}
+
+
+.trek-cta h2 {
+    font-size: 43px;
+
+    margin-bottom: 15px;
+}
+
+
+.trek-cta span {
+    display: block;
+
+    color: #c6cec9;
+
+    font-size: 15px;
+
+    margin-bottom: 30px;
+}
+
+
+.trek-cta a {
+    display: inline-block;
+
+    padding: 15px 30px;
+
+    background: #ffb703;
+
+    color: #17251d;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    border-radius: 30px;
+
+    transition: 0.3s;
+}
+
+
+.trek-cta a:hover {
+    background: white;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 30px 5%;
+
+    background: #0c1711;
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    color: #7e8982;
+
+    font-size: 12px;
+}
+
+
+.footer-logo {
+    color: white;
+
+    font-size: 22px;
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .trek-info-bar {
+        width: 90%;
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 30px;
+    }
+
+
+    .info-item {
+        border-right: none;
+    }
+
+
+    .about-container {
+        gap: 45px;
+    }
+
+
+    .about-content h2 {
+        font-size: 36px;
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+
+    .trek-navbar {
+        height: 75px;
+    }
+
+
+    .logo {
+        font-size: 23px;
+    }
+
+
+    .back-home {
+        font-size: 12px;
+    }
+
+
+    .hero-content {
+        min-height: calc(80vh - 75px);
+    }
+
+
+    .tagline {
+        font-size: 15px;
+    }
+
+
+    /* INFO */
+
+    .trek-info-bar {
+        grid-template-columns: 1fr 1fr;
+
+        padding: 25px 15px;
+
+        gap: 30px 10px;
+    }
+
+
+    .info-item {
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 8px;
+    }
+
+
+    /* ABOUT */
+
+    .about-trek {
+        padding: 100px 20px 70px;
+    }
+
+
+    .about-container {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+    }
+
+
+    .about-image img {
+        height: 350px;
+    }
+
+
+    .about-content h2 {
+        font-size: 34px;
+    }
+
+
+    /* ITINERARY */
+
+    .itinerary {
+        padding: 70px 20px;
+    }
+
+
+    .section-heading {
+        margin-bottom: 40px;
+    }
+
+
+    .section-heading h2 {
+        font-size: 34px;
+    }
+
+
+    .timeline-item {
+        grid-template-columns: 50px 1fr;
+
+        gap: 15px;
+    }
+
+
+    .day {
+        width: 45px;
+        height: 45px;
+
+        font-size: 12px;
+    }
+
+
+    .timeline-item:not(:last-child)::before {
+        left: 22px;
+
+        top: 45px;
+    }
+
+
+    .timeline-content {
+        padding: 20px;
+    }
+
+
+    /* INCLUSION */
+
+    .inclusions {
+        padding: 70px 20px;
+    }
+
+
+    .inclusion-container {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* CTA */
+
+    .trek-cta {
+        padding: 75px 20px;
+    }
+
+
+    .trek-cta h2 {
+        font-size: 34px;
+    }
+
+
+    /* FOOTER */
+
+    footer {
+        flex-direction: column;
+
+        gap: 12px;
+
+        text-align: center;
+    }
+
+}
+/* ===== TREK HERO IMAGES ===== */
+
+.kedarkantha-hero {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.65)),
+        url("../images/kedarkantha.jpg");
+}
+
+.valley-hero {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.65)),
+        url("../images/valley-of-flowers.jpg");
+}
+
+.hampta-hero {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.65)),
+        url("../images/hampta-pass.jpg");
+}
+
+.tungnath-hero {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.65)),
+        url("../images/tungnath.jpg");
+}
